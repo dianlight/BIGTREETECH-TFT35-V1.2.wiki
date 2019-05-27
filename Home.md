@@ -14,7 +14,9 @@ Don't popup dialog on processing message but display status with a simple sign o
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
     * Extend fs print view with the result from M20 ( list SD files )
-    * New Print Status 
+    * New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with command for stop / start / pause based on M2* commands.
+
+
 
 
 
