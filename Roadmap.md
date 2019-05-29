@@ -51,7 +51,7 @@ Modify the LCD layout to display a little status bar on top or on the bottom wit
   - [ ] Print time
    
 ***
-4. :white_check_mark: **Support for second Extrider:** _Branch:_ <missing>
+5. :white_check_mark: **Support for second Extrider:** _Branch:_ <missing>
 
 Add ability to control the second extruder. 
 
