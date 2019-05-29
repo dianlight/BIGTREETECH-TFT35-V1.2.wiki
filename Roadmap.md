@@ -13,7 +13,7 @@ Don't popup dialog on processing message but display status with a simple sign o
 
 
 ***
-2. :white_check_mark: **Board SD support:** _Branch:_ <missing>
+2. :white_check_mark: **Board SD support:** _Branch:_ board_sd_support
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
