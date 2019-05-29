@@ -27,6 +27,7 @@ Add the ability to print from SD onboard if exists ( GCode command M2* )
 3. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
 
 Add the ability to display printing status il the printer is printing from the other serial. 
+
 **Background**: I have an SKR v1.3 with two serial, so I able to print from USB with TFT35 online on the second serial.
 
 - [ ] Marlin Firmware integration/ adapter ( in discussion )
