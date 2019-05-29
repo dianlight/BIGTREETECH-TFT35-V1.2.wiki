@@ -1,4 +1,5 @@
-# Welcome to the BIGTREETECH-TFT35-V1.2 wiki!
+# Welcome to the BIGTREETECH-TFT35-V1.2 wiki! (dianlight fork!)
+
 
 This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware ability.   
 
@@ -18,6 +19,7 @@ Add the ability to print from SD onboard if exists ( GCode command M2* )
 
 - [ ] Add icon in Print.c to switch from Board SD and TFT SD view.
   - [ ] draw a new icon.
+  - [ ] how insert the new icon ( how?!? )
 - [ ] Extend fs print view with the result from M20 ( list SD files )
 - [ ] New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands.
 
@@ -36,6 +38,7 @@ Add the ability to display printing status il the printer is printing from the o
 
 Modify the LCD layout to display a little status bar on top or on the bottom with useful information like x,y,z position, temp ( e0, e1, bed ), busy_indicator 
 
+- [ ] Mini-Icon management and reosurce. ( 24x24 ? ) 
 - [ ] Define the layout and rearrange the global UI space. (UP or DOWN?) 
 - [ ] Define the font for status bar. ( it seems that the bootloader font and size can be the right choose ).
 - [ ] Use status-bar to display busy status ( icon or color ? )
@@ -46,6 +49,13 @@ Modify the LCD layout to display a little status bar on top or on the bottom wit
   - [ ] Print %
   - [ ] Print time
    
+***
+4. :white_check_mark: **Support for second Extrider:** _Branch:_ <missing>
+
+Add ability to control the second extruder. 
+
+- [ ] Button to switch from E1 and E2.
+- [ ] New Icon with 2 mark based on the actual Extruder icon.
 
 
 
