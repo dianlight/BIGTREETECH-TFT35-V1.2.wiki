@@ -2,8 +2,7 @@
 
 
 This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware ability.   
-
-## Mod planned and status:
+## Mod done and merged to upstream:
 1. :heavy_check_mark: **Busy support:** _Branch:_ busy_support  ( done )
 
 Added support for Merlin Firmware KeepAlive HOST_KEEPALIVE_FEATURE / M113. 
@@ -11,8 +10,10 @@ Don't popup dialog on processing message but display status with a simple sign o
 
 - [x] Support ` busy: processing ` Marlin Firmware report. --> **Done**. (Merged in upstream repository ) [ Yellow Dot Display ]
 
-
 ***
+
+## Mod planned and status:
+
 2. :white_check_mark: **Board SD support:** _Branch:_ board_sd_support
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
@@ -57,6 +58,15 @@ Add ability to control the second extruder.
 
 - [ ] Button to switch from E1 and E2.
 - [ ] New Icon with 2 mark based on the actual Extruder icon.
+
+***
+6. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
+
+Add to display/switch from TFT Menu to Marlin menu. 
+
+- [ ] Check if is possible with external_ui extension
+- [ ] New Icon/Menu for the switch.
+- [ ] Marlin Menu rendered engine
 
 
 
