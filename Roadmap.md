@@ -18,11 +18,12 @@ Don't popup dialog on processing message but display status with a simple sign o
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
-- [ ] Add icon in Print.c to switch from Board SD and TFT SD view. ![progress](http://progressed.io/bar/10 "progress")
+- [ ] ![progress](http://progressed.io/bar/10 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
   - [ ] draw a new icon. 
   - [ ] how insert the new icon ( how?!? )
-- [x] Extend fs print view with the result from M20 ( list SD files ) ![progress](http://progressed.io/bar/100 "progress")
-- [ ] New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands. ![progress](http://progressed.io/bar/2 "progress")
+- [x] ![progress](http://progressed.io/bar/100 "progress") Add GCode two-way command engine 
+- [x] ![progress](http://progressed.io/bar/100 "progress") Extend fs print view with the result from M20 ( list SD files ) 
+- [ ] ![progress](http://progressed.io/bar/2 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands. 
 
 ***
 3. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
@@ -31,7 +32,7 @@ Add the ability to display printing status il the printer is printing from the o
 
 **Background**: I have an SKR v1.3 with two serial, so I able to print from USB with TFT35 online on the second serial.
 
-- [ ] Marlin Firmware integration/ adapter ( in discussion ) ![progress](http://progressed.io/bar/8 "progress")
+- [ ] ![progress](http://progressed.io/bar/8 "progress") Marlin Firmware integration/ adapter ( in discussion ) 
 - [ ] Monitor printer status. 
 - [ ] Find a way to identify printing from other serial. 
 
