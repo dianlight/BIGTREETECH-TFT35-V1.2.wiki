@@ -3,7 +3,7 @@
 
 This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware ability.   
 ## Mod done and merged to upstream:
-1. :heavy_check_mark: **Busy support:** _Branch:_ busy_support  ( done )
+1. :heavy_check_mark:  ![progress](http://progressed.io/bar/100 "progress") **Busy support:** _Branch:_ busy_support   
 
 Added support for Merlin Firmware KeepAlive HOST_KEEPALIVE_FEATURE / M113. 
 Don't popup dialog on processing message but display status with a simple sign or icon
@@ -14,15 +14,15 @@ Don't popup dialog on processing message but display status with a simple sign o
 
 ## Mod planned and status:
 
-2. :white_check_mark: **Board SD support:** _Branch:_ board_sd_support
+2. :white_check_mark: ![progress](http://progressed.io/bar/28 "progress") **Board SD support:** _Branch:_ board_sd_support 
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
-- [ ] Add icon in Print.c to switch from Board SD and TFT SD view.
-  - [ ] draw a new icon.
+- [ ] Add icon in Print.c to switch from Board SD and TFT SD view. ![progress](http://progressed.io/bar/10 "progress")
+  - [ ] draw a new icon. 
   - [ ] how insert the new icon ( how?!? )
-- [ ] Extend fs print view with the result from M20 ( list SD files )
-- [ ] New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands.
+- [x] Extend fs print view with the result from M20 ( list SD files ) ![progress](http://progressed.io/bar/100 "progress")
+- [ ] New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands. ![progress](http://progressed.io/bar/2 "progress")
 
 ***
 3. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
@@ -31,7 +31,7 @@ Add the ability to display printing status il the printer is printing from the o
 
 **Background**: I have an SKR v1.3 with two serial, so I able to print from USB with TFT35 online on the second serial.
 
-- [ ] Marlin Firmware integration/ adapter ( in discussion )
+- [ ] Marlin Firmware integration/ adapter ( in discussion ) ![progress](http://progressed.io/bar/8 "progress")
 - [ ] Monitor printer status. 
 - [ ] Find a way to identify printing from other serial. 
 
