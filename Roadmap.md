@@ -51,9 +51,22 @@ Modify the LCD layout to display a little status bar on top or on the bottom wit
   - [ ] X,Y,Z position
   - [ ] Print %
   - [ ] Print time
+
+***
+5. :white_check_mark: **Printig UI rework:** _Branch:_ <missing>
+
+Rework on UI for printing. I don't like it I want more information on display. 
+ 
+- [ ] Define the layout and rearrange the UI space.
+- [ ] Add indicator from priority list:
+  - [ ] E1, E2 temp
+  - [ ] Bed temp
+  - [ ] X,Y,Z position
+  - [ ] Print %
+  - [ ] Print time
    
 ***
-5. :white_check_mark: **Support for second Extrider:** _Branch:_ <missing>
+6. :white_check_mark: **Support for second Extrider:** _Branch:_ <missing>
 
 Add ability to control the second extruder. 
 
@@ -61,13 +74,25 @@ Add ability to control the second extruder.
 - [ ] New Icon with 2 mark based on the actual Extruder icon.
 
 ***
-6. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
+7. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
 
 Add to display/switch from TFT Menu to Marlin menu. 
 
 - [ ] Check if is possible with external_ui extension
 - [ ] New Icon/Menu for the switch.
 - [ ] Marlin Menu rendered engine
+
+***
+8. :white_check_mark: **File Browser UI rework:** _Branch:_ <missing>
+
+The actual FS browser is very minimal.  
+
+- [ ] New UI. ( more file, smaller icons )
+- [ ] File function ( delete / rename / move )
+- [ ] Gcode view icon ( if I have memory! )
+- [ ] Gcode preview
+
+
 
 
 
