@@ -14,7 +14,7 @@ Don't popup dialog on processing message but display status with a simple sign o
 
 ## Mod planned and status:
 
-2. :white_check_mark: ![progress](http://progressed.io/bar/28 "progress") **Board SD support:** _Branch:_ board_sd_support 
+2. :white_check_mark: ![progress](http://progressed.io/bar/38 "progress") **Board SD support:** _Branch:_ board_sd_support 
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
@@ -23,7 +23,7 @@ Add the ability to print from SD onboard if exists ( GCode command M2* )
   - [ ] how insert the new icon ( how?!? )
 - [x] ![progress](http://progressed.io/bar/100 "progress") Add GCode two-way command engine 
 - [x] ![progress](http://progressed.io/bar/100 "progress") Extend fs print view with the result from M20 ( list SD files ) 
-- [ ] ![progress](http://progressed.io/bar/2 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands. 
+- [ ] ![progress](http://progressed.io/bar/80 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands. 
 
 ***
 3. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
