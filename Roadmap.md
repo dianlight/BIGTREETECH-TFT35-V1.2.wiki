@@ -14,16 +14,17 @@ Don't popup dialog on processing message but display status with a simple sign o
 
 ## Mod planned and status:
 
-2. :white_check_mark: ![progress](http://progressed.io/bar/38 "progress") **Board SD support:** _Branch:_ board_sd_support 
+2. :white_check_mark: ![progress](http://progressed.io/bar/78 "progress") **Board SD support:** _Branch:_ board_sd_support 
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
-- [ ] ![progress](http://progressed.io/bar/10 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
+- [ ] ![progress](http://progressed.io/bar/90 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
   - [ ] draw a new icon. 
-  - [ ] how insert the new icon ( how?!? )
-- [x] ![progress](http://progressed.io/bar/100 "progress") Add GCode two-way command engine 
-- [x] ![progress](http://progressed.io/bar/100 "progress") Extend fs print view with the result from M20 ( list SD files ) 
+  - [X] how insert the new icon ( Found a solution! )
+- [x] ![progress](http://progressed.io/bar/90 "progress") Add GCode two-way command engine 
+- [x] ![progress](http://progressed.io/bar/90 "progress") Extend fs print view with the result from M20 ( list SD files ) 
 - [ ] ![progress](http://progressed.io/bar/80 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands. 
+- [ ] ![progress](http://progressed.io/bar/50 "progress") Remerge upstream 
 
 ***
 3. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
@@ -66,15 +67,7 @@ Rework on UI for printing. I don't like it I want more information on display.
   - [ ] Print time
    
 ***
-6. :white_check_mark: **Support for second Extrider:** _Branch:_ <missing>
-
-Add ability to control the second extruder. 
-
-- [ ] Button to switch from E1 and E2.
-- [ ] New Icon with 2 mark based on the actual Extruder icon.
-
-***
-7. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
+6. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
 
 Add to display/switch from TFT Menu to Marlin menu. 
 
@@ -83,7 +76,7 @@ Add to display/switch from TFT Menu to Marlin menu.
 - [ ] Marlin Menu rendered engine
 
 ***
-8. :white_check_mark: **File Browser UI rework:** _Branch:_ <missing>
+7. :white_check_mark: **File Browser UI rework:** _Branch:_ <missing>
 
 The actual FS browser is very minimal.  
 
