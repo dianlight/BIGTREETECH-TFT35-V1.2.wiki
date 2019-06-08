@@ -14,31 +14,41 @@ Don't popup dialog on processing message but display status with a simple sign o
 
 ## Mod planned and status:
 
-2. :white_check_mark: ![progress](http://progressed.io/bar/78 "progress") **Board SD support:** _Branch:_ board_sd_support 
+2. :white_check_mark: ![progress](http://progressed.io/bar/98 "progress") **Board SD support:** _Branch:_ board_sd_support 
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
-- [ ] ![progress](http://progressed.io/bar/90 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
-  - [ ] draw a new icon. 
-  - [X] how insert the new icon ( Found a solution! )
-- [x] ![progress](http://progressed.io/bar/90 "progress") Add GCode two-way command engine 
-- [x] ![progress](http://progressed.io/bar/90 "progress") Extend fs print view with the result from M20 ( list SD files ) 
-- [ ] ![progress](http://progressed.io/bar/80 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands. 
-- [ ] ![progress](http://progressed.io/bar/50 "progress") Remerge upstream 
+- [X] ![progress](http://progressed.io/bar/100 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
+  - [X] draw 2 new icon. 
+- [x] ![progress](http://progressed.io/bar/95 "progress") Add GCode two-way command engine 
+- [x] ![progress](http://progressed.io/bar/100 "progress") Extend fs print view with the result from M20 ( list SD files ) 
+- [ ] ![progress](http://progressed.io/bar/90 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands.
+  - [ ] Add support for target temperature.
+  - [ ] Multi extruder support
+  - [ ] Progress bar on loading GCode ( if is possible )
+- [X] ![progress](http://progressed.io/bar/100 "progress") Remerge upstream 
 
 ***
-3. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
+3. :white_check_mark: **Marlin Firmware 2.0.x Autoconfig:** _Branch:_ <missing>
 
-Add the ability to display printing status il the printer is printing from the other serial. 
+For many functionalities it is necessary that the Firmware has particular settings in compilation. To keep the two configurations synchronized, you can enter the reference to Marlin's Configuration.h and Configuration_adv.h and "translate" the configurations automatically.
+It may also be interesting to enter the firmware check (M115) at the start of the serial line.
 
-**Background**: I have an SKR v1.3 with two serial, so I able to print from USB with TFT35 online on the second serial.
-
-- [ ] ![progress](http://progressed.io/bar/8 "progress") Marlin Firmware integration/ adapter ( in discussion ) 
-- [ ] Monitor printer status. 
-- [ ] Find a way to identify printing from other serial. 
+- [ ] ![progress](http://progressed.io/bar/0 "progress") Marlin Firmware config integration
+  - [ ] ![progress](http://progressed.io/bar/0 "progress") Config TIPS based on firmware config
+- [ ] ![progress](http://progressed.io/bar/0 "progress") M115 startup check
+  - [ ] ![progress](http://progressed.io/bar/0 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
 
 ***
-4. :white_check_mark: **Display status bar:** _Branch:_ <missing>
+4. :white_check_mark: **Filament Load/Unload command:** _Branch:_ <missing>
+
+Single button to load and unload filament on one extruder.
+
+- [ ] ![progress](http://progressed.io/bar/0 "progress") New Change Filament Menu
+  - [ ] ![progress](http://progressed.io/bar/0 "progress") New Icon
+
+***
+5. :white_check_mark: **Display status bar:** _Branch:_ <missing>
 
 Modify the LCD layout to display a little status bar on top or on the bottom with useful information like x,y,z position, temp ( e0, e1, bed ), busy_indicator 
 
@@ -53,8 +63,21 @@ Modify the LCD layout to display a little status bar on top or on the bottom wit
   - [ ] Print %
   - [ ] Print time
 
+
 ***
-5. :white_check_mark: **Printig UI rework:** _Branch:_ <missing>
+6. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
+
+Add the ability to display printing status il the printer is printing from the other serial. 
+
+**Background**: I have an SKR v1.3 with two serial, so I able to print from USB with TFT35 online on the second serial.
+
+- [ ] ![progress](http://progressed.io/bar/8 "progress") Marlin Firmware integration/ adapter ( in discussion ) 
+- [ ] Monitor printer status. 
+- [ ] Find a way to identify printing from other serial. 
+
+
+***
+7. :white_check_mark: **Printig UI rework:** _Branch:_ <missing>
 
 Rework on UI for printing. I don't like it I want more information on display. 
  
@@ -67,7 +90,7 @@ Rework on UI for printing. I don't like it I want more information on display.
   - [ ] Print time
    
 ***
-6. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
+8. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
 
 Add to display/switch from TFT Menu to Marlin menu. 
 
@@ -76,7 +99,7 @@ Add to display/switch from TFT Menu to Marlin menu.
 - [ ] Marlin Menu rendered engine
 
 ***
-7. :white_check_mark: **File Browser UI rework:** _Branch:_ <missing>
+9. :white_check_mark: **File Browser UI rework:** _Branch:_ <missing>
 
 The actual FS browser is very minimal.  
 
