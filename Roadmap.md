@@ -2,15 +2,6 @@
 
 
 This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware ability.   
-## Mod done and merged to upstream:
-1. :heavy_check_mark:  ![progress](http://progressed.io/bar/100 "progress") **Busy support:** _Branch:_ busy_support   
-
-Added support for Merlin Firmware KeepAlive HOST_KEEPALIVE_FEATURE / M113. 
-Don't popup dialog on processing message but display status with a simple sign or icon
-
-- [x] Support ` busy: processing ` Marlin Firmware report. --> **Done**. (Merged in upstream repository ) [ Yellow Dot Display ]
-
-***
 
 ## Mod planned and status:
 
@@ -107,6 +98,17 @@ The actual FS browser is very minimal.
 - [ ] File function ( delete / rename / move )
 - [ ] Gcode view icon ( if I have memory! )
 - [ ] Gcode preview
+
+***
+
+## Mod merged to upstream:
+
+- Firmware 2.1.12
+
+  :heavy_check_mark:  ![progress](http://progressed.io/bar/100 "progress") **Busy support:** _Branch:_ busy_support [ Merged on 1.2.11 ]  
+
+  Added support for Merlin Firmware KeepAlive HOST_KEEPALIVE_FEATURE / M113. 
+  Don't popup dialog on processing message but display status with a simple sign or icon
 
 
 
