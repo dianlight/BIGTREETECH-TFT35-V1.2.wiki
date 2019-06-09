@@ -5,21 +5,21 @@ This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware
 
 ## Mod planned and status:
 
-2. :white_check_mark: ![progress](http://progressed.io/bar/95 "progress") **Board SD support:** _Branch:_ board_sd_support 
+2. :white_check_mark: ![progress](http://progressed.io/bar/100 "progress") **Board SD support:** _Branch:_ board_sd_support - **!Need Test!**
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
 - [X] ![progress](http://progressed.io/bar/100 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
   - [X] draw 2 new icon. 
-- [ ] ![progress](http://progressed.io/bar/98 "progress") Add GCode two-way command engine
-- [ ] ![progress](http://progressed.io/bar/90 "progress") Extend fs print view with the result from M20 ( list SD files ) 
-  - [ ] Add M33  LONG_FILENAME_HOST_SUPPORT. 
-- [ ] ![progress](http://progressed.io/bar/98 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands.
+- [X] ![progress](http://progressed.io/bar/100 "progress") Add GCode two-way command engine
+- [X] ![progress](http://progressed.io/bar/100 "progress") Extend fs print view with the result from M20 ( list SD files ) 
+  - ~~Add M33  LONG_FILENAME_HOST_SUPPORT.~~  [Feature removed]
+- [X] ![progress](http://progressed.io/bar/100 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands.
   - [X] Add support for target temperature.
   - [X] Multi extruder support
-  - [ ] Progress bar on loading GCode ( if is possible )
-  - [ ] Pause/Resume support
-  - [ ] Powerlost support
+  - ~~Progress bar on loading GCode~~ ( Not possible. Serial don't give informations )
+  - [X] Pause/Resume support
+  - ~~Powerlost support~~ (Already in Marlin)
 - [X] ![progress](http://progressed.io/bar/100 "progress") Remerge upstream 
 
 ***
