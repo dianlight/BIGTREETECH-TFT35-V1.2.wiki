@@ -5,7 +5,8 @@ This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware
 
 ## Mod planned and status:
 
-2. :white_check_mark: ![progress](http://progressed.io/bar/100 "progress") **Board SD support:** _Branch:_ board_sd_support - **!Need Test!**
+2. :white_check_mark: ![progress](http://progressed.io/bar/100 "progress") **Board SD support:** _Branch:_ board_sd_support - **!Need Test!** [Pull Request](https://github.com/bigtreetech/BIGTREETECH-TFT35-V1.2/pull/31)
+
 
 Add the ability to print from SD onboard if exists ( GCode command M2* )
 
