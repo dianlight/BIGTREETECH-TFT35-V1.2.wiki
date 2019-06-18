@@ -5,31 +5,12 @@ This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware
 
 ## Mod planned and status:
 
-2. :white_check_mark: ![progress](http://progressed.io/bar/100 "progress") **Board SD support:** _Branch:_ board_sd_support - **!Need Test!** [Pull Request](https://github.com/bigtreetech/BIGTREETECH-TFT35-V1.2/pull/31)
+3. :white_check_mark: **Marlin Firmware 2.0.x Autoconfig:** _Branch:_ autoconfig
 
-
-Add the ability to print from SD onboard if exists ( GCode command M2* )
-
-- [X] ![progress](http://progressed.io/bar/100 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
-  - [X] draw 2 new icon. 
-- [X] ![progress](http://progressed.io/bar/100 "progress") Add GCode two-way command engine
-- [X] ![progress](http://progressed.io/bar/100 "progress") Extend fs print view with the result from M20 ( list SD files ) 
-  - ~~Add M33  LONG_FILENAME_HOST_SUPPORT.~~  [Feature removed]
-- [X] ![progress](http://progressed.io/bar/100 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands.
-  - [X] Add support for target temperature.
-  - [X] Multi extruder support
-  - ~~Progress bar on loading GCode~~ ( Not possible. Serial don't give informations )
-  - [X] Pause/Resume support
-  - ~~Powerlost support~~ (Already in Marlin)
-- [X] ![progress](http://progressed.io/bar/100 "progress") Remerge upstream 
-
-***
-3. :white_check_mark: **Marlin Firmware 2.0.x Autoconfig:** _Branch:_ <missing>
-
-For many functionalities it is necessary that the Firmware has particular settings in compilation. To keep the two configurations synchronized, you can enter the reference to Marlin's Configuration.h and Configuration_adv.h and "translate" the configurations automatically.
+For many functionalities, it is necessary that the Firmware has particular settings in the compilation. To keep the two configurations synchronized, you can enter the reference to Marlin's Configuration.h and Configuration_adv.h and "translate" the configurations automatically.
 It may also be interesting to enter the firmware check (M115) at the start of the serial line.
 
-- [ ] ![progress](http://progressed.io/bar/0 "progress") Marlin Firmware config integration
+- [ ] ![progress](http://progressed.io/bar/1 "progress") Marlin Firmware config integration
   - [ ] ![progress](http://progressed.io/bar/0 "progress") Config TIPS based on firmware config
 - [ ] ![progress](http://progressed.io/bar/0 "progress") M115 startup check
   - [ ] ![progress](http://progressed.io/bar/0 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
@@ -108,7 +89,30 @@ The actual FS browser is very minimal.
 
 ## Mod merged to upstream:
 
-- Firmware 2.1.12
+- Official Firmware 2.1.13
+
+  :white_check_mark: ![progress](http://progressed.io/bar/100 "progress") **Board SD support:** _Branch:_ 
+board_sd_support - **!Need Test!** [ Merged on 1.2.12 ] 
+
+  Add the ability to print from SD onboard if exists ( GCode command M2* )
+
+  - [X] ![progress](http://progressed.io/bar/100 "progress") Add icon in Print.c to switch from Board SD and TFT SD view. 
+    - [X] draw 2 new icon. 
+  - [X] ![progress](http://progressed.io/bar/100 "progress") Add GCode two-way command engine
+  - [X] ![progress](http://progressed.io/bar/100 "progress") Extend fs print view with the result from M20 ( list SD files ) 
+    - ~~Add M33  LONG_FILENAME_HOST_SUPPORT.~~  [Feature removed]
+  - [X] ![progress](http://progressed.io/bar/100 "progress") New PrintingSD Menu ( or extend existing ) to display print status ( M27 ). Triggered from M27 in printing with a command for stop/start/pause based on M2* commands.
+    - [X] Add support for target temperature.
+    - [X] Multi extruder support
+    - ~~Progress bar on loading GCode~~ ( Not possible. Serial don't give informations )
+    - [X] Pause/Resume support
+    - ~~Powerlost support~~ (Already in Marlin)
+  - [X] ![progress](http://progressed.io/bar/100 "progress") Remerge upstream 
+
+***
+
+
+- Official Firmware 2.1.12
 
   :heavy_check_mark:  ![progress](http://progressed.io/bar/100 "progress") **Busy support:** _Branch:_ busy_support [ Merged on 1.2.11 ]  
 
