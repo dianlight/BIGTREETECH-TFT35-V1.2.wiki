@@ -10,11 +10,11 @@ This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware
 For many functionalities, it is necessary that the Firmware has particular settings in the compilation. To keep the two configurations synchronized, you can enter the reference to Marlin's Configuration.h and Configuration_adv.h and "translate" the configurations automatically.
 It may also be interesting to enter the firmware check (M115) at the start of the serial line.
 
-- [ ] ![progress](http://progressed.io/bar/90 "progress") Marlin Firmware config integration
-  - [ ] ![progress](http://progressed.io/bar/10 "progress") Config TIPS based on firmware config
-- [ ] ![progress](http://progressed.io/bar/0 "progress") M115 startup check
-  - [ ] ![progress](http://progressed.io/bar/0 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
-- [ ] ![progress](http://progressed.io/bar/0 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
+- [X] ![progress](http://progressed.io/bar/100 "progress") Marlin Firmware config integration
+  - [ ] ![progress](http://progressed.io/bar/70 "progress") Config TIPS based on firmware config
+- [ ] ![progress](http://progressed.io/bar/50 "progress") M115 startup check
+  - [ ] ![progress](http://progressed.io/bar/50 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
+- [ ] ![progress](http://progressed.io/bar/50 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
 
 ***
 4. :white_check_mark: **Filament Load/Unload command:** _Branch:_ <missing>
