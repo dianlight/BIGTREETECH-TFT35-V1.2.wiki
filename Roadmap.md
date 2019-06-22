@@ -13,8 +13,11 @@ It may also be interesting to enter the firmware check (M115) at the start of th
 - [X] ![progress](http://progressed.io/bar/100 "progress") Marlin Firmware config integration
   - [ ] ![progress](http://progressed.io/bar/70 "progress") Config TIPS based on firmware config
 - [ ] ![progress](http://progressed.io/bar/50 "progress") M115 startup check
+  - [X] New Icon
   - [ ] ![progress](http://progressed.io/bar/50 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
-- [ ] ![progress](http://progressed.io/bar/50 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
+  - [ ] ![progress](http://progressed.io/bar/50 "progress") QRCode for error details
+- [ ] ![progress](http://progressed.io/bar/70 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
+- [x] BabyStep configuration
 
 ***
 4. :white_check_mark: **Filament Load/Unload command:** _Branch:_ <missing>
@@ -22,7 +25,7 @@ It may also be interesting to enter the firmware check (M115) at the start of th
 Single button to load and unload filament on one extruder.
 
 - [ ] ![progress](http://progressed.io/bar/0 "progress") New Change Filament Menu
-  - [ ] ![progress](http://progressed.io/bar/0 "progress") New Icon
+  - [ ] New Icons
 
 ***
 5. :white_check_mark: **Display status bar:** _Branch:_ <missing>
