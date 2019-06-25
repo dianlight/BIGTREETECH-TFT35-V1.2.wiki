@@ -20,11 +20,24 @@ It may also be interesting to enter the firmware check (M115) at the start of th
 - [x] BabyStep configuration
 
 ***
-4. :white_check_mark: **Filament Load/Unload command:** _Branch:_ <missing>
+4. :white_check_mark: **More command:** _Branch:_ <missing>
 
-Single button to load and unload filament on one extruder.
+New useful function on TFT35 menu. ( Alternative to Marlin Menu integration )
 
-- [ ] ![progress](http://progressed.io/bar/0 "progress") New Change Filament Menu
+- [ ] More Main Menu section
+  - [ ] ![progress](http://progressed.io/bar/0 "progress") More Function Menu
+  - [ ] New Icons
+
+- [ ] PLA and ABS Preheat
+  - [ ] ![progress](http://progressed.io/bar/0 "progress") New Preheat Menu
+  - [ ] New Icons
+
+- [ ] Manual Leveling 
+  - [ ] ![progress](http://progressed.io/bar/0 "progress") New Wizard ( follow G28 S0/1/2 M500 instructions )
+  - [ ] New Icons
+
+- [ ] Filament Load/Unload command
+  - [ ] ![progress](http://progressed.io/bar/0 "progress") New Change Filament Menu
   - [ ] New Icons
 
 ***
