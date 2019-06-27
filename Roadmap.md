@@ -5,7 +5,7 @@ This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware
 
 ## Mod planned and status:
 
-3. :white_check_mark: **Marlin Firmware 2.0.x Autoconfig:** _Branch:_ autoconfig
+3. :white_check_mark: **Marlin Firmware 2.0.x Autoconfig and USB Print Support:* _Branch:_ autoconfig
 
 For many functionalities, it is necessary that the Firmware has particular settings in the compilation. To keep the two configurations synchronized, you can enter the reference to Marlin's Configuration.h and Configuration_adv.h and "translate" the configurations automatically.
 It may also be interesting to enter the firmware check (M115) at the start of the serial line.
@@ -18,6 +18,17 @@ It may also be interesting to enter the firmware check (M115) at the start of th
   - [ ] ![progress](http://progressed.io/bar/50 "progress") QRCode for error details
 - [ ] ![progress](http://progressed.io/bar/70 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
 - [x] BabyStep configuration
+
+Add the ability to display printing status il the printer is printing from the other serial. 
+
+**Background**: I have an SKR v1.3 with two serial, so I able to print from USB with TFT35 online on the second serial.
+
+### **NOTE**: To try it you need a custom Marlin firmware. Please, see my Marlin branch ( [/dianlight/Marlin](/dianlight/Marlin)).
+
+- [ ] ![progress](http://progressed.io/bar/60 "progress") Marlin Firmware integration / adapter ( apha ) 
+  - [ ] ![progress](http://progressed.io/bar/10 "progress") Monitor printer status. 
+  - [X] Find a way to identify printing from other serial. 
+
 
 ***
 4. :white_check_mark: **More command:** _Branch:_ <missing>
@@ -56,21 +67,8 @@ Modify the LCD layout to display a little status bar on top or on the bottom wit
   - [ ] Print %
   - [ ] Print time
 
-
 ***
-6. :white_check_mark: **USB Print Support / OctoPrint:** _Branch:_ <missing>
-
-Add the ability to display printing status il the printer is printing from the other serial. 
-
-**Background**: I have an SKR v1.3 with two serial, so I able to print from USB with TFT35 online on the second serial.
-
-- [ ] ![progress](http://progressed.io/bar/8 "progress") Marlin Firmware integration/ adapter ( in discussion ) 
-- [ ] Monitor printer status. 
-- [ ] Find a way to identify printing from other serial. 
-
-
-***
-7. :white_check_mark: **Printing UI rework:** _Branch:_ <missing>
+6. :white_check_mark: **Printing UI rework:** _Branch:_ <missing>
 
 Rework on UI for printing. I don't like it I want more information on display. 
  
@@ -84,16 +82,16 @@ Rework on UI for printing. I don't like it I want more information on display.
   - [ ] estimated time to finish
    
 ***
-8. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
+7. :white_check_mark: **Marlin menu display/switch:** _Branch:_ <missing>
 
 Add to display/switch from TFT Menu to Marlin menu. 
 
-- [ ] Check if is possible with external_ui extension
+- [ ] External_ui extension to support Marlin menu hook.
+  - [ ] Marlin Menu rendered engine
 - [ ] New Icon/Menu for the switch.
-- [ ] Marlin Menu rendered engine
 
 ***
-9. :white_check_mark: **File Browser UI rework:** _Branch:_ <missing>
+8. :white_check_mark: **File Browser UI rework:** _Branch:_ <missing>
 
 The actual FS browser is very minimal.  
 
