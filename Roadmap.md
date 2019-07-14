@@ -11,13 +11,14 @@ For many functionalities, it is necessary that the Firmware has particular setti
 It may also be interesting to enter the firmware check (M115) at the start of the serial line.
 
 - [X] ![progress](http://progressed.io/bar/100 "progress") Marlin Firmware config integration
-  - [ ] ![progress](http://progressed.io/bar/70 "progress") Config TIPS based on firmware config
-- [ ] ![progress](http://progressed.io/bar/50 "progress") M115 startup check
+  - [ ] ![progress](http://progressed.io/bar/80 "progress") Config TIPS based on firmware config
+- [ ] ![progress](http://progressed.io/bar/90 "progress") M115 startup check
   - [X] New Icon
-  - [ ] ![progress](http://progressed.io/bar/50 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
-  - [ ] ![progress](http://progressed.io/bar/50 "progress") QRCode for error details
-- [ ] ![progress](http://progressed.io/bar/70 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
+  - [ ] ![progress](http://progressed.io/bar/90 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
+  - [ ] ![progress](http://progressed.io/bar/90 "progress") QRCode for error details
+- [X] ![progress](http://progressed.io/bar/100 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
 - [x] BabyStep configuration
+- [x] QRcode integration
 
 Add the ability to display printing status il the printer is printing from the other serial. 
 
@@ -26,7 +27,7 @@ Add the ability to display printing status il the printer is printing from the o
 ### **NOTE**: To try it you need a custom Marlin firmware. Please, see my Marlin branch ( [/dianlight/Marlin](/dianlight/Marlin)).
 
 - [ ] ![progress](http://progressed.io/bar/60 "progress") Marlin Firmware integration / adapter ( apha ) 
-  - [ ] ![progress](http://progressed.io/bar/10 "progress") Monitor printer status. 
+  - [ ] ![progress](http://progressed.io/bar/20 "progress") Monitor printer status. 
   - [X] Find a way to identify printing from other serial. 
 
 
@@ -56,11 +57,12 @@ New useful function on TFT35 menu. ( Alternative to Marlin Menu integration )
 
 Modify the LCD layout to display a little status bar on top or on the bottom with useful information like x,y,z position, temp ( e0, e1, bed ), busy_indicator 
 
-- [ ] Mini-Icon management and reosurce. ( 24x24 ? ) 
-- [ ] Define the layout and rearrange the global UI space. (UP or DOWN?) 
-- [ ] Define the font for status bar. ( it seems that the bootloader font and size can be the right choose ).
-- [ ] Use status-bar to display busy status ( icon or color ? )
-- [ ] Add indicator from priority list:
+- [ ] New graphics engine (littlevgl?)
+ - [ ] Mini-Icon management and reosurce. ( 24x24 ? ) 
+ - [ ] Define the layout and rearrange the global UI space. (UP or DOWN?) 
+ - [ ] Define the font for status bar. ( it seems that the bootloader font and size can be the right choose ).
+ - [ ] Use status-bar to display busy status ( icon or color ? )
+ - [ ] Add indicator from priority list:
   - [ ] E1, E2 temp
   - [ ] Bed temp
   - [ ] X,Y,Z position
@@ -71,9 +73,10 @@ Modify the LCD layout to display a little status bar on top or on the bottom wit
 6. :white_check_mark: **Printing UI rework:** _Branch:_ <missing>
 
 Rework on UI for printing. I don't like it I want more information on display. 
- 
-- [ ] Define the layout and rearrange the UI space.
-- [ ] Add indicator from priority list:
+
+- [ ] New graphics engine (littlevgl?) 
+ - [ ] Define the layout and rearrange the UI space.
+ - [ ] Add indicator from priority list:
   - [ ] E1, E2 temp
   - [ ] Bed temp
   - [ ] X,Y,Z position
