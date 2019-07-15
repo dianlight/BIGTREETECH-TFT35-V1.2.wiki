@@ -11,14 +11,15 @@ For many functionalities, it is necessary that the Firmware has particular setti
 It may also be interesting to enter the firmware check (M115) at the start of the serial line.
 
 - [X] ![progress](http://progressed.io/bar/100 "progress") Marlin Firmware config integration
-  - [ ] ![progress](http://progressed.io/bar/80 "progress") Config TIPS based on firmware config
-- [ ] ![progress](http://progressed.io/bar/90 "progress") M115 startup check
+  - [X] ![progress](http://progressed.io/bar/100 "progress") Config TIPS based on firmware config
+- [X] ![progress](http://progressed.io/bar/100 "progress") M115 startup check
   - [X] New Icon
-  - [ ] ![progress](http://progressed.io/bar/90 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
-  - [ ] ![progress](http://progressed.io/bar/90 "progress") QRCode for error details
+  - [X] ![progress](http://progressed.io/bar/100 "progress") Support for EXTENDED_CAPABILITIES_REPORT 
+  - [X] ![progress](http://progressed.io/bar/100 "progress") QRCode for error details
 - [X] ![progress](http://progressed.io/bar/100 "progress") M105 / M155 switch based on AUTO_REPORT_TEMPERATURES startup check
 - [x] BabyStep configuration
 - [x] QRcode integration
+- [ ] Code cleanup for pull request
 
 Add the ability to display printing status il the printer is printing from the other serial. 
 
@@ -26,9 +27,11 @@ Add the ability to display printing status il the printer is printing from the o
 
 ### **NOTE**: To try it you need a custom Marlin firmware. Please, see my Marlin branch ( [/dianlight/Marlin](/dianlight/Marlin)).
 
-- [ ] ![progress](http://progressed.io/bar/60 "progress") Marlin Firmware integration / adapter ( apha ) 
-  - [ ] ![progress](http://progressed.io/bar/20 "progress") Monitor printer status. 
+- [ ] ![progress](http://progressed.io/bar/80 "progress") Marlin Firmware integration / adapter ( beta ) 
+  - [ ] ![progress](http://progressed.io/bar/80 "progress") Monitor printer status. 
   - [X] Find a way to identify printing from other serial. 
+- [ ] Issue#2 "Compile with NOZZLE_PARK"
+- [ ] Code cleanup for pull request
 
 
 ***
