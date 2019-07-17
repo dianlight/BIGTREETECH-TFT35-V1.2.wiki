@@ -1,8 +1,8 @@
 # ATTENTION!
-## bigtreetch decided to unify and move the firmware to a nìew repository so this fork is no more useful. All future update will be in [dianlight/BIGTREETECH-TouchScreenFirmware](https://github.com/dianlight/BIGTREETECH-TouchScreenFirmware)
+## bigtreetch decided to unify and move the firmware to a new repository so this fork is no more useful. All future update will be in [dianlight/BIGTREETECH-TouchScreenFirmware](https://github.com/dianlight/BIGTREETECH-TouchScreenFirmware)
 
 
-# Welcome to the BIGTREETECH-TFT35-V1.2 wiki! (dianlight fork!)[dead]
+# Welcome to the BIGTREETECH-TFT35-V1.2 wiki! (dianlight fork!)[**dead**]
 
 
 This is a simple todo list based on what I will insert in my TFT35-V1.2 firmware ability.   
