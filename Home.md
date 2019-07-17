@@ -1,3 +1,7 @@
+# ATTENTION!
+## bigtreetch decided to unify and move the firmeware to a nìew repository so this fork is no more userfull. All future update will be in [dianlight/BIGTREETECH-TouchScreenFirmware](https://github.com/dianlight/BIGTREETECH-TouchScreenFirmware)
+
+
 # Welcome to the Wiki of my branch.
 
 Below you will find as much information as possible about my development plans.
